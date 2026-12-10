@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=default_tool_on_open
+X-Python-2-Compatible=false
+Name=Default Tool On Open
+Name[zh_CN]=打开文档时的默认工具
+Comment=Switches to a tool of your choice whenever a document is opened or created.
+Comment[zh_CN]=打开或新建文档时，自动切换到你指定的工具。
